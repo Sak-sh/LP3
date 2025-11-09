@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        ".fantomasignore": "ignore",
+        "iostream": "cpp",
+        "vector": "cpp"
+    }
+}
